@@ -1,0 +1,12 @@
+# Next.js dependencies
+interactive_quote/node_modules/
+interactive_quote/.next/
+interactive_quote/out/
+interactive_quote/build/
+
+# Local Environment Files
+.env*.local
+
+# System Files
+.DS_Store
+Thumbs.db
